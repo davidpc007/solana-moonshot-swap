@@ -2,6 +2,10 @@
 
 This is a Node.js and Express backend project that facilitates moonshot swap transactions using moonshot-sdk, TypeScript, Solana web3, and solana/spl-token. It listens for swap (buy/sell) requests and creates transactions accordingly. The project is deployable to Vercel.
 
+[![Twitter](https://img.shields.io/badge/Twitter-@toptrendev-black?style=for-the-badge&logo=twitter&logoColor=1DA1F2)](https://x.com/toptrendev)
+[![Discord](https://img.shields.io/badge/Discord-toptrendev-black?style=for-the-badge&logo=discord&logoColor=5865F2)](https://discord.com/users/648385188774019072)
+[![Telegram](https://img.shields.io/badge/Telegram-@toptrendev_146-black?style=for-the-badge&logo=telegram&logoColor=2CA5E0)](https://t.me/toptrendev_146)
+
 ## Features
 - Handle swap (buy/sell) requests.
 - Create moonshot swap transactions.
@@ -59,9 +63,3 @@ To create a transaction, use the following parameters:
 - `amount`: When buying, input SOL amount; when selling, omit this value.
 - `tradeDirection`: Use `"BUY"` for buying and `"SELL"` for selling.
 - `slippageBps`: Default is `100` and can be omitted.
-
-## Contact
-If you have any questions or want more customized app for specific use cases, please feel free to contact me to below contacts.
-
-- E-Mail: adamglab0731.pl@gmail.com
-- Telegram: [@bettyjk_0915](https://t.me/bettyjk_0915)
