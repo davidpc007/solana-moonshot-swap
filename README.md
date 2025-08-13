@@ -23,7 +23,7 @@ This is a Node.js and Express backend project that facilitates moonshot swap tra
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/dappsol/moonshot-swap.git
+   git clone https://github.com/TopTrenDev/solana-moonshot-swap.git
    cd moonshot-swap
    ```
 
